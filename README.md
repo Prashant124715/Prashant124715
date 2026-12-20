@@ -8,7 +8,7 @@
 ## 🚀 About Me
 
 - 🎓 Second-year B.E. Information Technology student at **Don Bosco Institute of Technology, Mumbai**.
-- 📊 Maintaining a CGPA of **8.74**.
+- 📊 Maintaining a CGPA of **8.95**.
 - 💻 Building full-stack web applications using React.js, JavaScript, and Firebase.
 - 🌱 Currently learning **Java, Spring Boot, REST APIs, SQL, and Backend Development**.
 - 👨‍💻 Technical Head at **SIE, DBIT**.
